@@ -1,14 +1,14 @@
 # Python Practice
 
-A comprehensive collection of Python practice programs, structured lab exercises, data structure implementations, and algorithmic problems developed by [priyanshu-1368](https://github.com/priyanshu-1368) in the [Python-Practice](https://github.com/priyanshu-1368/Python-Practice) repository.
+A comprehensive collection of Python practice programs, structured lab exercises, data structure implementations, algorithmic problems, and Object-Oriented Programming (OOP) projects developed by [priyanshu-1368](https://github.com/priyanshu-1368) in the [Python-Practice](https://github.com/priyanshu-1368/Python-Practice) repository.
 
 ---
 
 ## Overview
 
-This repository serves as a progressive learning track for Python programming, spanning basic console I/O and conditional control flow to multi-dimensional data structures, custom functions, array sorting, and algorithmic pattern printing. 
+This repository serves as a progressive learning track for Python programming, spanning basic console I/O and conditional control flow to built-in data structures, custom functions (`*args`, `**kwargs`, higher-order functions, recursion), interactive menu-driven tasks, algorithmic pattern printing, and Object-Oriented Programming concepts—including classes, objects, constructors (`__init__`), instance methods, single and multi-level inheritance, `super().__init__()`, and method chaining.
 
-The curriculum aligns with practical coursework completed through **red & white multimedia education**, focusing on hands-on fundamentals, data type manipulation, and computational logic.
+The curriculum aligns with practical coursework completed through **red & white multimedia education**, focusing on hands-on fundamentals, data type manipulation, computational logic, and object-oriented design.
 
 ---
 
@@ -56,8 +56,62 @@ Python-Practice/
 │       ├── Set Operations.py
 │       └── Type Conversion (Casting).py
 ├── Extra Tasks/
+│   ├── Order System.py
+│   ├── Rock, Paper and Scissor.py
+│   ├── Telecom Calling System.py
+│   ├── Triangle sides.py
+│   └── XY coordinate system.py
 ├── Function, Array & Sorting/
-└── Patterns/
+│   ├── Geometric Series.py
+│   ├── Lab Work - 7.1/
+│   │   ├── Area of Rectangle with Docstring.py
+│   │   ├── Built-in Functions.py
+│   │   ├── Character Frequency Dictionary.py
+│   │   ├── Check Employee Attributes using kwargs.py
+│   │   ├── Factorial UDF.py
+│   │   ├── Fibonacci Sequence with Docstring.py
+│   │   ├── Filter Strings and Numbers using args.py
+│   │   ├── Higher-Order Function for Cube.py
+│   │   ├── List Operations.py
+│   │   ├── Person Description using kwargs.py
+│   │   ├── Print Student Names using args.py
+│   │   ├── Square List using List Comprehension.py
+│   │   └── Sum and Product using args.py
+│   └── Lab Work - 7.2/
+│       ├── Area and Perimeter of Rectangle.py
+│       ├── Separate Words by Starting Letter.PY
+│       ├── Split Vowels and Consonants from String.py
+│       └── Square and Cube Tuple.py
+├── OOP Concepts/
+│   ├── Class & object/
+│   │   ├── car_class.py
+│   │   ├── cricket_player_class.py
+│   │   ├── electronic_device_class.py
+│   │   ├── fashion_product_class.py
+│   │   ├── flight_class.py
+│   │   ├── football_player_class.py
+│   │   ├── game_class.py
+│   │   ├── hospital_class.py
+│   │   ├── movie_class.py
+│   │   ├── online_order_class.py
+│   │   ├── pharmacy_class.py
+│   │   ├── product_class.py
+│   │   ├── restaurant_class.py
+│   │   ├── series_class.py
+│   │   ├── train_class.py
+│   │   └── wedding_class.py
+│   └── Inheritance/
+│       ├── bank_account.py
+│       ├── employee_salary.py
+│       ├── family_details.py
+│       ├── school_student.py
+│       └── vehicle_system.py
+├── Patterns/
+│   ├── Pattern 1.py
+│   ├── right angled triangle 2.py
+│   ├── right angled triangle 3.py
+│   └── right angled triangle.py
+└── README.md
 ```
 
 ---
@@ -121,25 +175,101 @@ This module explores Python built-in data types through progressive laboratory a
 
 ### 3. Extra Tasks
 
-A curated suite of supplementary practice exercises designed to consolidate procedural problem-solving skills, handle edge cases, and apply logic across varied scenarios.
+The `Extra Tasks/` directory contains 5 supplementary procedural programs covering structural pattern matching (`match-case`), interactive game loops, and geometric/coordinate classification:
+
+| Script Name | Concepts Covered | Summary |
+| :--- | :--- | :--- |
+| `Order System.py` | Nested `match-case`, `input()`, `int()` | Implements a two-level fast-food ordering menu for sandwiches, pizzas, and burgers with invalid-input handling. |
+| `Rock, Paper and Scissor.py` | `random` module, `while True`, lists, `.capitalize()` | Runs an interactive Rock, Paper, Scissor game against a bot with a 3-life counter and game-over loop exit. |
+| `Telecom Calling System.py` | Nested `match-case`, IVR menu routing | Simulates a multilingual telecom customer care system supporting English, Hindi, and Gujarati service menus. |
+| `Triangle sides.py` | `float()`, chained equality, `if-elif-else` | Classifies a triangle as equilateral, isosceles, or scalene from three user-entered side lengths. |
+| `XY coordinate system.py` | `float()`, compound boolean logic (`and`) | Determines which quadrant (1–4) a Cartesian `(x, y)` point belongs to, or whether it lies on the axes. |
 
 ---
 
 ### 4. Function, Array & Sorting
 
-Programs dedicated to modular programming, data sequence processing, and classic algorithmic techniques:
-* **Functions**: Modular code encapsulation, parameter passing, return values, and reusable routines.
-* **Arrays & Sequences**: Homogeneous and heterogeneous list processing.
-* **Sorting Algorithms**: Sorting mechanisms and in-place sequence ordering.
+This directory contains 18 scripts dedicated to recursion, user-defined functions (UDFs), built-in sequence operations, docstrings, `*args`/`**kwargs`, higher-order functions, and multi-value returns:
+
+#### Root Script
+| Script Name | Concepts Covered | Summary |
+| :--- | :--- | :--- |
+| `Geometric Series.py` | Recursion, `for` loop, exponentiation (`**`), zero-division check | Calculates the geometric series sum (`1/x^i`) recursively via `geo_sum(x, n)` and iteratively with step-by-step totals. |
+
+#### Lab Work - 7.1: Functions, Docstrings, `*args`, `**kwargs` & Higher-Order Functions
+| Script Name | Concepts Covered | Summary |
+| :--- | :--- | :--- |
+| `Area of Rectangle with Docstring.py` | UDF, docstrings (`__doc__`), return values | Defines `calculate_area(length, width)` with a full docstring, prints `__doc__`, and computes a rectangle's area. |
+| `Built-in Functions.py` | `type()`, `len()`, `max()`, `min()`, `sum()`, `sorted()` | Demonstrates core Python built-in sequence functions on a list of integers. |
+| `Character Frequency Dictionary.py` | UDF, dictionaries, `.get()` | Counts character occurrences in a string and returns a frequency dictionary. |
+| `Check Employee Attributes using kwargs.py` | `**kwargs`, list comprehension, membership check | Validates required employee attributes (`name`, `department`, `salary`) and reports missing fields or prints all details. |
+| `Factorial UDF.py` | UDF, `for` loop, negative-input guard | Computes the iterative factorial of a non-negative integer and returns `None` for negative values. |
+| `Fibonacci Sequence with Docstring.py` | UDF, docstrings (`__doc__`), `while` loop, tuple unpacking | Generates a list of Fibonacci numbers up to a given limit and prints the function's docstring. |
+| `Filter Strings and Numbers using args.py` | `*args`, `isinstance()`, tuple return | Separates mixed positional arguments into a tuple of strings and a tuple of numeric values (`int`/`float`). |
+| `Higher-Order Function for Cube.py` | Higher-order functions, list comprehension | Passes `calculate_cube` as a callback into `process_list(func, numbers)` to cube each element in a list. |
+| `List Operations.py` | UDF, `sum()`, `max()`, `min()`, tuple unpacking | Returns the sum, maximum, and minimum of a numeric list from a single function call. |
+| `Person Description using kwargs.py` | `**kwargs`, `.items()`, `.capitalize()` | Prints arbitrary person attributes passed as keyword arguments with capitalized labels. |
+| `Print Student Names using args.py` | `*args`, empty-argument check, `for` loop | Displays all student names passed as positional arguments, or reports an empty list when none are supplied. |
+| `Square List using List Comprehension.py` | UDF, list comprehension, exponentiation | Returns a new list containing the square of every number in the input list. |
+| `Sum and Product using args.py` | `*args`, accumulators, multiple return values | Computes and returns both the sum and product of variable numeric positional arguments. |
+
+#### Lab Work - 7.2: Multi-Value Returns & String/Word Processing
+| Script Name | Concepts Covered | Summary |
+| :--- | :--- | :--- |
+| `Area and Perimeter of Rectangle.py` | UDF, multiple return values, tuple unpacking | Computes and returns both the area and perimeter of a rectangle. |
+| `Separate Words by Starting Letter.PY` | UDF, list filtering, indexing, multiple return values | Splits a list of words into two lists depending on whether each word starts with a vowel or consonant. |
+| `Split Vowels and Consonants from String.py` | UDF, string traversal, membership testing | Separates characters in a string into a vowel string and a string of remaining characters. |
+| `Square and Cube Tuple.py` | UDF, exponentiation, tuple return | Calculates and returns a `(square, cube)` tuple for a given number. |
 
 ---
 
-### 5. Patterns
+### 5. OOP Concepts
 
-Iterative console output programs using nested loops to render geometric and numerical shapes:
-* Nested `for` and `while` loop logic.
-* Right-angled triangles, inverted pyramids, and symmetric patterns.
-* Character, symbol (`*`), and incremental number matrices.
+The `OOP Concepts/` directory contains 21 scripts organized into foundational class-and-object modeling and single/multi-level inheritance hierarchies:
+
+#### Class & object
+Each script defines a domain-specific class with an `__init__()` constructor, a formatted `details()` display method, 5 sample instances stored in a list, and a `for` loop to print every object's attributes:
+
+| Script Name | OOP Concepts Demonstrated | Summary |
+| :--- | :--- | :--- |
+| `car_class.py` | Class `Car`, `__init__()`, `details()`, list of objects | Models 5 cars with name, brand, fuel type, mileage, and price attributes. |
+| `cricket_player_class.py` | Class `CricketPlayer`, `__init__()`, `details()`, list of objects | Models 5 cricket players with name, country, age, total runs, and role. |
+| `electronic_device_class.py` | Class `ElectronicDevice`, `__init__()`, `details()`, list of objects | Models 5 electronic devices with name, brand, model, price, and warranty. |
+| `fashion_product_class.py` | Class `FashionProduct`, `__init__()`, `details()`, list of objects | Models 5 fashion items with product name, brand, size, color, and price. |
+| `flight_class.py` | Class `Flight`, `__init__()`, `details()`, list of objects | Models 5 flights with flight number, airline, source, destination, and ticket price. |
+| `football_player_class.py` | Class `FootballPlayer`, `__init__()`, `details()`, list of objects | Models 5 football players with name, age, country, position, and jersey number. |
+| `game_class.py` | Class `Game`, `__init__()`, `details()`, list of objects | Models 5 video games with title, genre/type, developer, release year, and price. |
+| `hospital_class.py` | Class `Hospital`, `__init__()`, `details()`, list of objects | Models 5 hospitals with name, location, total beds, contact number, and specialization. |
+| `movie_class.py` | Class `Movie`, `__init__()`, `details()`, list of objects | Models 5 movies with title, director, release year, rating, and language. |
+| `online_order_class.py` | Class `OnlineOrder`, `__init__()`, `details()`, list of objects | Models 5 online orders with order ID, customer name, date, total amount, and payment status. |
+| `pharmacy_class.py` | Class `Pharmacy`, `__init__()`, `details()`, list of objects | Models 5 medicines with name, company, type, price, and expiry date. |
+| `product_class.py` | Class `Product`, `__init__()`, `details()`, list of objects | Models 5 retail products with product ID, name, category, price, and quantity. |
+| `restaurant_class.py` | Class `Restaurant`, `__init__()`, `details()`, list of objects | Models 5 restaurants with name, location, rating, food type, and contact number. |
+| `series_class.py` | Class `WebSeries`, `__init__()`, `details()`, list of objects | Models 5 web series with title, streaming platform, season count, genre, and rating. |
+| `train_class.py` | Class `Train`, `__init__()`, `details()`, list of objects | Models 5 trains with train number, name, source, destination, and ticket price. |
+| `wedding_class.py` | Class `Wedding`, `__init__()`, `details()`, list of objects | Models 5 wedding records with bride, groom, date, location, and guest count. |
+
+#### Inheritance
+| Script Name | OOP Concepts Demonstrated | Summary |
+| :--- | :--- | :--- |
+| `bank_account.py` | Single Inheritance (`BankAccount` -> `SavingsAccount`), `super().__init__()`, state-mutating methods | Implements deposit, validated withdrawal, balance inquiry, and percentage interest calculation across two savings accounts. |
+| `employee_salary.py` | Multi-Level Inheritance (`Employee` -> `Manager` -> `SeniorManager`), `super().__init__()`, method chaining | Chains `details()` -> `show_manager()` -> `calculate_total_sal()` to print employee details, department, and total salary (`basic_salary + bonus`). |
+| `family_details.py` | Multi-Level Inheritance (`GrandFather` -> `Father` -> `Child`), `super().__init__()`, method chaining | Displays a three-generation family tree by calling `grandfather_info()` and `father_info()` inside `Child.family_tree()`. |
+| `school_student.py` | Single Inheritance (`Person` -> `Student`), `super().__init__()`, method chaining | Reuses `Person.introduce()` inside `Student.student_info()` to display name, age, school, and grade. |
+| `vehicle_system.py` | Multi-Level Inheritance (`Vehicle` -> `Car` -> `ElectricCar`), `super().__init__()` | Extends vehicle attributes across three levels (`brand`/`model` -> `fuel_type` -> `battery_capacity`) with dedicated info methods. |
+
+---
+
+### 6. Patterns
+
+The `Patterns/` directory contains 4 nested-loop scripts that render numerical right-angled triangle patterns in the console:
+
+| Script Name | Concepts Covered | Summary |
+| :--- | :--- | :--- |
+| `Pattern 1.py` | Nested `for` loops, reverse `range()`, variable `n` | Prints a 5-row right-angled number triangle from `5` down to `1 2 3 4 5` using `n = 5`. |
+| `right angled triangle 2.py` | Nested `for` loops, reverse `range()` | Prints a 5-row right-angled number triangle (`5`, `4 5`, ..., `1 2 3 4 5`) using hardcoded bounds. |
+| `right angled triangle 3.py` | Nested `for` loops, `range()` | Prints an inverted 5-row right-angled number triangle starting from `1 2 3 4 5` down to `5`. |
+| `right angled triangle.py` | Nested `for` loops, negative-step `range()` | Prints a 5-row descending right-angled number triangle (`5`, `5 4`, ..., `5 4 3 2 1`). |
 
 ---
 
@@ -182,7 +312,7 @@ From `first.py`:
 
 ### Prerequisites
 
-* Python 3.8 or higher installed on your system.
+* Python 3.8 or higher installed on your system (Python 3.10+ required for `match-case` scripts in `Extra Tasks/`).
 
 ### Running Any Program
 
@@ -200,4 +330,9 @@ From `first.py`:
 3. To run scripts with spaces in folder or file names, wrap the path in quotes:
    ```bash
    python "Datatypes in Detail/Lab Work - 5.1/Palindrome Check.py"
+   ```
+
+4. Run an Object-Oriented Programming script from `OOP Concepts/`:
+   ```bash
+   python "OOP Concepts/Inheritance/bank_account.py"
    ```
